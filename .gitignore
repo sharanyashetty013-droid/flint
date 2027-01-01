@@ -1,0 +1,17 @@
+flint
+test
+bench
+model
+pipe
+ticks.txt
+expected.txt
+rtl.txt
+*.exe
+book_model
+bookpipe
+book_in.txt
+book_exp.txt
+book_rtl.txt
+trader.json
+trader.asc
+data/real.txt
